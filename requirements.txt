@@ -1,5 +1,7 @@
-streamlit
+streamlit>=1.50
 pandas
 numpy
-scikit-learn
 plotly
+scikit-learn
+scipy
+joblib

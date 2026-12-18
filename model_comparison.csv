@@ -1,0 +1,5 @@
+model,R2,MAE_points,seconds
+Gradient Boosting,0.7118,7.97,15
+Linear Regression,0.7081,8.03,0
+Ridge,0.7081,8.03,0
+Random Forest,0.6623,8.63,5
